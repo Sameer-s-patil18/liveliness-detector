@@ -1,0 +1,20 @@
+# Core dependencies
+streamlit==1.28.0
+opencv-python==4.8.1.78
+numpy==1.24.3
+Pillow==10.1.0
+
+# Face detection and recognition
+mtcnn==0.1.1
+deepface==0.0.79
+
+# Deep learning frameworks (optimized for M2)
+tensorflow-macos==2.13.0
+tensorflow-metal==1.0.0
+
+# Real-time video streaming (will auto-install compatible av version)
+streamlit-webrtc==0.47.1
+
+# Additional utilities
+pandas==2.0.3
+scikit-learn==1.3.0
